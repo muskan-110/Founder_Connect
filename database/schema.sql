@@ -1,0 +1,3 @@
+-- Canonical PostgreSQL schema
+-- Run database/migrations/001_initial_schema.sql for a complete install.
+-- This file is retained as the schema entry point for future tooling.

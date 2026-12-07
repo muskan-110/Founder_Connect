@@ -1,0 +1,37 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+
+# Node
+node_modules/
+dist/
+build/
+
+# Private uploads and storage
+uploads/resumes/
+storage/resumes/
+backend/uploads/
+backend/storage/
+
+# Temporary and database files
+*.tmp
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and OS
+.DS_Store
+.vscode/
+.idea/
+
+# Research datasets containing founder contact information
+data_pipeline/data/

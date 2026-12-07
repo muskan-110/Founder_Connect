@@ -1,0 +1,12 @@
+-- FounderConnect demo seed data.
+-- No demo records are inserted in Phase 1 because this repository must not
+-- invent real startup, founder, or email records.
+-- Safe reset pattern for future demo-only data:
+-- BEGIN;
+-- DELETE FROM outreach WHERE test_recipient_email LIKE '%@example.test';
+-- DELETE FROM sources WHERE source_url LIKE 'demo:%';
+-- DELETE FROM startup_founders WHERE designation LIKE 'DEMO:%';
+-- DELETE FROM founders WHERE linkedin_url_normalized LIKE 'demo:%';
+-- DELETE FROM startups WHERE domain_normalized LIKE 'demo.%';
+-- DELETE FROM user_profiles WHERE email LIKE '%@example.test';
+-- COMMIT;
